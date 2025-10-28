@@ -1,0 +1,20 @@
+{
+  "name": "apintwo",
+  "version": "2.4.0",
+  "description": "Trabalho referente a nota n2 da materia de programação serverside",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js ",
+    "test": "test"
+  },
+  "author": "Samuel Lucas Correa Silveira e Filipe da Silva Ferreira",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "type" :"module"
+  
+}
